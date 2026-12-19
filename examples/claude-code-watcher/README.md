@@ -11,7 +11,7 @@ There is no exchange client, no wallet, no key other than `LIVETENNIS_API_KEY`.
 ```bash
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-export LIVETENNIS_API_KEY=ltapi_...        # free key: https://livetennisapi.com/subscribe/free
+export LIVETENNIS_API_KEY=twjp_...        # free key: https://livetennisapi.com/subscribe/free
 
 python watcher.py                          # poll every 60 s
 python watcher.py --once                   # one poll

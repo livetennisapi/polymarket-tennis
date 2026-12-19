@@ -84,7 +84,7 @@ Python 3.11+. Single runtime dependency: `httpx`.
 pmtennis discover --matches-only --moneyline-only
 
 # 2. get a free Live Tennis API key (https://livetennisapi.com/subscribe/free)
-export LIVETENNIS_API_KEY=ltapi_...
+export LIVETENNIS_API_KEY=twjp_...
 
 # 3. inspect the matching decision for one market
 pmtennis match atp-lehecka-fils-2026-08-17

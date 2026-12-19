@@ -51,7 +51,7 @@ metadata:
 ```bash
 pip install polymarket-tennis          # Python 3.11+, depends only on httpx
 pmtennis discover --matches-only --moneyline-only   # keyless, Gamma only
-export LIVETENNIS_API_KEY=ltapi_...    # free, no card: https://livetennisapi.com/subscribe/free
+export LIVETENNIS_API_KEY=twjp_...    # free, no card: https://livetennisapi.com/subscribe/free
 pmtennis match atp-lehecka-fils-2026-08-17          # show the pairing decision + confidence
 pmtennis watch atp-lehecka-fils-2026-08-17          # 1 request per poll, 60 s default
 ```
