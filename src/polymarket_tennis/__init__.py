@@ -13,7 +13,7 @@ from .matching import MatchDecision, extract_market_players, match_market
 from .models import TennisMarket
 from .providers import LiveScoreProvider, StaticLiveScoreProvider
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "GammaClient",

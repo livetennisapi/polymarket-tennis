@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "polymarket-tennis"
-version = "0.1.0"
+version = "0.1.1"
 description = "Observe tennis event markets on Polymarket next to live match state from the Live Tennis API. Discovery, matching, joined view — observe-only."
 readme = "README.md"
 license = "MIT"
