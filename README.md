@@ -166,8 +166,9 @@ price comes from Gamma, which is keyless and doesn't touch your quota):
 So the free tier comfortably covers developing, testing, and following a
 handful of tracked matches at a gentle cadence — it is not sized for
 continuous fast polling of many matches. Paid tiers add completed-match
-history and point-by-point (Basic), match events, market prices and bulk
-packages (Pro), and win probability and in-play stats (Ultra) — details at
+history and point-by-point (Basic). Ultra adds match events, market prices,
+bulk packages, win probability and in-play stats. Pro is the Basic data with
+10,000 calls a day and 300 a minute. Details are at
 [livetennisapi.com](https://livetennisapi.com).
 
 **Note on price data:** all market prices in this toolkit come from
